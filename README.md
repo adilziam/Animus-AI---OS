@@ -143,4 +143,4 @@ For partnerships, licensing inquiries, or general questions:
 
 ---
 
-**Built with ❤️ by [adilziam](https://github.com/adilziam)**
+**Built for traders to expand reach and market research by [adilziam](https://github.com/adilziam)**
